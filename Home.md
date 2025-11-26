@@ -102,29 +102,3 @@ Documentation migrated to wiki: November 25, 2025
 ---
 
 **Note**: Archive pages contain historical records and may have outdated information. Always refer to active documentation pages for current practices.
-
----
-
-## 🎯 Footer
-
-<div align="center">
-
-### ⚓ SignalsMaster
-
-**Master Naval Signal Flags Through Interactive Training**
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?logo=github)](https://github.com/mjsamaha/SignalsMaster)
-[![Firebase](https://img.shields.io/badge/Firebase-Hosting-FFCA28?logo=firebase)](https://firebase.google.com/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mjsamaha/SignalsMaster/blob/master/LICENSE)
-
-**[🏠 Live App](https://signalsmaster-40d2f.web.app)** • **[📖 Documentation](https://github.com/mjsamaha/SignalsMaster/wiki)** • **[🐛 Issues](https://github.com/mjsamaha/SignalsMaster/issues)** • **[🤝 Contribute](https://github.com/mjsamaha/SignalsMaster#-contributing)**
-
----
-
-Built with **Angular 20** • **Ionic 8** • **Firebase** • **TypeScript**
-
-_Making signal flag training accessible to military personnel, signalers, and cadets worldwide_
-
-**© 2025 SignalsMaster** • [mjsamaha](https://github.com/mjsamaha)
-
-</div>
