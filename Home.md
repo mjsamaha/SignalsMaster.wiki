@@ -2,6 +2,8 @@
 
 Welcome to the SignalsMaster documentation hub! This wiki contains all project documentation organized by category.
 
+Feedback Platform [SignalsMaster - User Feedback](https://signalsmaster.sleekplan.app/)
+
 ## 📖 Documentation Structure
 
 ### 📚 Guides
